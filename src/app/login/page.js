@@ -1,12 +1,12 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
 import { authClient } from '@/lib/auth-client';
 import { FaGoogle, FaEnvelope, FaLock, FaUtensils } from 'react-icons/fa';
 
-export default function Login() {
+function LoginContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { user, login, loading: authLoading } = useAuth();
@@ -139,5 +139,18 @@ export default function Login() {
         </button>
       </div>
     </div>
+  );
+}
+
+export default function Login() {
+  return (
+    <Suspense fallback={
+      <div className="flex flex-col items-center justify-center min-h-[50vh] py-20 flex-1">
+        <div className="animate-spin rounded-full h-10 w-10 border-2 border-primary border-t-transparent mb-4" />
+        <span className="text-sm font-semibold text-muted-foreground">Loading login...</span>
+      </div>
+    }>
+      <LoginContent />
+    </Suspense>
   );
 }

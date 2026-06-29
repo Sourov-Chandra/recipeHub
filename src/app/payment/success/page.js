@@ -1,12 +1,12 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
 import { fetchAPI } from '@/lib/api';
 import { FaCheckCircle, FaCrown, FaReceipt, FaChevronRight } from 'react-icons/fa';
 import confetti from 'canvas-confetti';
 
-export default function PaymentSuccess() {
+function PaymentSuccessContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { checkUserSession } = useAuth();
@@ -123,5 +123,18 @@ export default function PaymentSuccess() {
         </>
       )}
     </div>
+  );
+}
+
+export default function PaymentSuccess() {
+  return (
+    <Suspense fallback={
+      <div className="flex flex-col items-center justify-center min-h-[50vh] py-20 flex-1">
+        <div className="animate-spin rounded-full h-10 w-10 border-2 border-primary border-t-transparent mb-4" />
+        <span className="text-sm font-semibold text-muted-foreground">Verifying payment...</span>
+      </div>
+    }>
+      <PaymentSuccessContent />
+    </Suspense>
   );
 }

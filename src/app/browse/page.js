@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { fetchAPI } from '@/lib/api';
 import RecipeCard from '@/components/RecipeCard';
@@ -7,7 +7,7 @@ import { FaSearch, FaChevronLeft, FaChevronRight, FaTimes, FaFilter } from 'reac
 
 const CATEGORIES = ['Breakfast', 'Main Course', 'Dessert', 'Beverage', 'Salad', 'Soup', 'Appetizer'];
 
-export default function BrowseRecipes() {
+function BrowseRecipesContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
 
@@ -226,5 +226,18 @@ export default function BrowseRecipes() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function BrowseRecipes() {
+  return (
+    <Suspense fallback={
+      <div className="flex flex-col items-center justify-center min-h-[50vh] py-20 flex-1">
+        <div className="animate-spin rounded-full h-10 w-10 border-2 border-primary border-t-transparent mb-4" />
+        <span className="text-sm font-semibold text-muted-foreground">Loading recipes...</span>
+      </div>
+    }>
+      <BrowseRecipesContent />
+    </Suspense>
   );
 }
