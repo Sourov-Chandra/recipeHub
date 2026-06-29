@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# RecipeHub — Recipe Sharing Platform (Client Side)
 
-## Getting Started
+RecipeHub is a full-featured, responsive web application built with **Next.js 15 (App Router)** and **Tailwind CSS**. It serves as the frontend client for food enthusiasts to browse, publish, purchase, and manage culinary recipes.
 
-First, run the development server:
+---
 
+## Key Features
+
+1. **Authentication System**:
+   - Custom credentials register and login with strict password validations.
+   - Built-in integration for Google Social Logins.
+   - Persistent logged-in session cookies (HTTPOnly, cross-origin safe).
+
+2. **Dashboard Controls**:
+   - **User Dashboard**: Overview counters, personal recipe manager, favorites manager, purchase logs, and profile updating.
+   - **Admin Dashboard**: Block/unblock users, delete/edit/feature recipes, dismiss flag reports, and review transaction logs.
+
+3. **Stripe Payments Integration**:
+   - Upgrade to Premium member to unlock unlimited uploads.
+   - Buy individual premium recipes using Stripe Checkout.
+
+4. **Additional Visual Highlights**:
+   - Fully responsive, mobile-first design.
+   - Dynamic dark/light theme switching toggle.
+   - Entrance and stagger card animations powered by Framer Motion.
+   - Celebration canvas-confetti upon payment success confirmations.
+
+---
+
+## Technical Stack
+
+- **Core**: Next.js 15, React, JavaScript
+- **Styling**: Tailwind CSS, React Icons
+- **Animation**: Framer Motion, Canvas Confetti
+- **Payments**: @stripe/stripe-js
+- **Auth Client**: Better Auth React Client
+
+---
+
+## Installation & Running Locally
+
+### 1. Prerequisites
+Make sure you have Node.js (v18+) and npm installed.
+
+### 2. Install dependencies
+Run the following command inside the client root folder:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Setup Environment Configuration
+Create a `.env` file in the client root folder:
+```env
+NEXT_PUBLIC_API_URL=http://localhost:5000/api
+```
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 4. Run Development Server
+Start the client server:
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) to view the application in the browser.
