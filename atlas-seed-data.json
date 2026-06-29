@@ -1,0 +1,136 @@
+{
+  "users": [
+    {
+      "name": "Admin RecipeHub",
+      "email": "admin@recipehub.com",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80",
+      "role": "admin",
+      "isBlocked": false,
+      "isPremium": true,
+      "createdAt": { "$date": "2026-06-29T10:00:00Z" },
+      "updatedAt": { "$date": "2026-06-29T10:00:00Z" }
+    },
+    {
+      "name": "Chef Jessica",
+      "email": "jessica@chef.com",
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "role": "user",
+      "isBlocked": false,
+      "isPremium": true,
+      "createdAt": { "$date": "2026-06-29T10:10:00Z" },
+      "updatedAt": { "$date": "2026-06-29T10:10:00Z" }
+    },
+    {
+      "name": "Mark Baker",
+      "email": "mark@user.com",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "role": "user",
+      "isBlocked": false,
+      "isPremium": false,
+      "createdAt": { "$date": "2026-06-29T10:20:00Z" },
+      "updatedAt": { "$date": "2026-06-29T10:20:00Z" }
+    }
+  ],
+  "recipes": [
+    {
+      "recipeName": "Mediterranean Garlic Butter Shrimp",
+      "recipeImage": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=800&auto=format&fit=crop&q=60",
+      "category": "Main Course",
+      "cuisineType": "Mediterranean",
+      "difficultyLevel": "Easy",
+      "preparationTime": 20,
+      "ingredients": [
+        "1 lb large shrimp, peeled and deveined",
+        "4 cloves garlic, minced",
+        "3 tbsp unsalted butter",
+        "1 tbsp olive oil",
+        "Juice of 1/2 lemon",
+        "Salt and freshly ground black pepper to taste",
+        "Fresh parsley, chopped, for garnish"
+      ],
+      "instructions": "1. Heat olive oil and 1 tbsp butter in a large skillet over medium-high heat.\n2. Add shrimp, salt, and pepper. Cook for 2 minutes on each side until pink.\n3. Add garlic and stir constantly for 1 minute until fragrant.\n4. Stir in remaining butter and lemon juice. Cook for 1 minute until butter is melted.\n5. Garnish with parsley and serve hot with crusty bread.",
+      "authorName": "Chef Jessica",
+      "authorEmail": "jessica@chef.com",
+      "likesCount": 342,
+      "isFeatured": true,
+      "status": "published",
+      "price": 0,
+      "createdAt": { "$date": "2026-06-29T11:00:00Z" },
+      "updatedAt": { "$date": "2026-06-29T11:00:00Z" }
+    },
+    {
+      "recipeName": "Classic French Chocolate Souffle",
+      "recipeImage": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&auto=format&fit=crop&q=60",
+      "category": "Dessert",
+      "cuisineType": "French",
+      "difficultyLevel": "Hard",
+      "preparationTime": 45,
+      "ingredients": [
+        "1/2 cup granulated sugar",
+        "4 oz bittersweet chocolate, chopped",
+        "3 large egg yolks",
+        "4 large egg whites",
+        "3 tbsp unsalted butter",
+        "1 pinch cream of tartar",
+        "Powdered sugar for dusting"
+      ],
+      "instructions": "1. Preheat oven to 375°F. Butter four ramekins and dust inside with sugar.\n2. Melt chocolate and butter in a heatproof bowl set over simmering water.\n3. Whisk egg yolks into melted chocolate mixture until sugar is smooth.\n4. Beat egg whites with cream of tartar and sugar until stiff peaks form.\n5. Gently fold egg whites into chocolate mixture in three batches.\n6. Spoon into ramekins and bake for 14-16 minutes until puffed. Serve immediately dusted with powdered sugar.",
+      "authorName": "Chef Jessica",
+      "authorEmail": "jessica@chef.com",
+      "likesCount": 512,
+      "isFeatured": false,
+      "status": "published",
+      "price": 0,
+      "createdAt": { "$date": "2026-06-29T11:15:00Z" },
+      "updatedAt": { "$date": "2026-06-29T11:15:00Z" }
+    },
+    {
+      "recipeName": "Gourmet Truffle Beef Wellington",
+      "recipeImage": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=60",
+      "category": "Main Course",
+      "cuisineType": "British",
+      "difficultyLevel": "Hard",
+      "preparationTime": 120,
+      "ingredients": [
+        "2 lb center-cut beef tenderloin",
+        "1 lb mixed wild mushrooms, finely chopped",
+        "2 tbsp black truffle paste",
+        "8 slices prosciutto di Parma",
+        "2 tbsp Dijon mustard",
+        "1 sheet puff pastry",
+        "2 egg yolks, beaten"
+      ],
+      "instructions": "1. Sear beef on all sides in a hot pan. Brush with Dijon mustard and set aside.\n2. Cook chopped mushrooms in a dry pan until all moisture evaporates, then stir in truffle paste.\n3. Lay prosciutto on plastic wrap, spread mushroom duxelles, and wrap beef tightly. Chill for 30 minutes.\n4. Roll puff pastry sheet, wrap beef bundle, brush with egg wash, and score.\n5. Bake at 400°F for 30 minutes until golden brown. Rest for 10 minutes before slicing.",
+      "authorName": "Admin RecipeHub",
+      "authorEmail": "admin@recipehub.com",
+      "likesCount": 89,
+      "isFeatured": true,
+      "status": "published",
+      "price": 4.99,
+      "createdAt": { "$date": "2026-06-29T11:30:00Z" },
+      "updatedAt": { "$date": "2026-06-29T11:30:00Z" }
+    },
+    {
+      "recipeName": "Stolen Secret Cookies Formula",
+      "recipeImage": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&auto=format&fit=crop&q=60",
+      "category": "Dessert",
+      "cuisineType": "American",
+      "difficultyLevel": "Easy",
+      "preparationTime": 15,
+      "ingredients": [
+        "1 cup butter",
+        "1 cup chocolate chips",
+        "secret proprietary compound"
+      ],
+      "instructions": "Mix it all and bake at 350F for 10 minutes.",
+      "authorName": "Mark Baker",
+      "authorEmail": "mark@user.com",
+      "likesCount": 2,
+      "isFeatured": false,
+      "status": "reported",
+      "price": 0,
+      "createdAt": { "$date": "2026-06-29T12:00:00Z" },
+      "updatedAt": { "$date": "2026-06-29T12:00:00Z" }
+    }
+  ]
+}
