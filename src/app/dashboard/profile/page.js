@@ -90,7 +90,7 @@ export default function Profile() {
       )}
 
       <form onSubmit={handleSubmit} className="space-y-6 max-w-xl">
-        {/* Avatar Display */}
+        {}
         <div className="flex items-center gap-4">
           <img
             src={imageUrl || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80'}
@@ -114,7 +114,7 @@ export default function Profile() {
         </div>
 
         <div className="space-y-4">
-          {/* Email (Read Only) */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Email Address (Read-Only)</label>
             <div className="relative">
@@ -128,7 +128,7 @@ export default function Profile() {
             </div>
           </div>
 
-          {/* Name */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Display Name</label>
             <div className="relative">
@@ -144,7 +144,7 @@ export default function Profile() {
             </div>
           </div>
 
-          {/* Image URL & File Upload */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">
               Profile Avatar URL

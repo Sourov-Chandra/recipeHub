@@ -68,7 +68,7 @@ export default function MyFavorites() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {favorites.map((recipe) => (
             <div key={recipe._id} className="group relative flex flex-col h-full bg-card rounded-2xl border border-border overflow-hidden hover:shadow-lg transition-all duration-300">
-              {/* Recipe Image */}
+              {}
               <div className="relative aspect-video w-full overflow-hidden bg-muted">
                 <img
                   src={recipe.recipeImage || 'https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=800&auto=format&fit=crop&q=60'}
@@ -80,7 +80,7 @@ export default function MyFavorites() {
                 </span>
               </div>
 
-              {/* Info Body */}
+              {}
               <div className="p-4 flex-1 flex flex-col justify-between">
                 <div>
                   <h3 className="text-base font-bold text-foreground line-clamp-1 group-hover:text-primary transition-colors">

@@ -17,14 +17,14 @@ export default function Register() {
   const [loading, setLoading] = useState(false);
   const [uploading, setUploading] = useState(false);
 
-  // If already logged in, redirect away
+  
   useEffect(() => {
     if (user) {
       router.push('/dashboard');
     }
   }, [user]);
 
-  // Handle local file upload to imgbb
+  
   const handleImageUpload = async (e) => {
     const file = e.target.files[0];
     if (!file) return;
@@ -59,7 +59,7 @@ export default function Register() {
     e.preventDefault();
     setError('');
 
-    // Password validation: minimum 6 chars, 1 uppercase, 1 lowercase
+    
     const hasUppercase = /[A-Z]/.test(password);
     const hasLowercase = /[a-z]/.test(password);
     if (password.length < 6 || !hasUppercase || !hasLowercase) {
@@ -104,7 +104,7 @@ export default function Register() {
 
         <form onSubmit={handleSubmit} className="space-y-6">
           <div className="space-y-4">
-            {/* Name */}
+            {}
             <div>
               <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Full Name</label>
               <div className="relative">
@@ -120,7 +120,7 @@ export default function Register() {
               </div>
             </div>
 
-            {/* Email */}
+            {}
             <div>
               <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Email Address</label>
               <div className="relative">
@@ -136,7 +136,7 @@ export default function Register() {
               </div>
             </div>
 
-            {/* Image URL & File Upload */}
+            {}
             <div>
               <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">
                 Profile Image URL
@@ -153,7 +153,7 @@ export default function Register() {
                   <FaImage className="absolute left-3.5 top-3.5 h-4 w-4 text-muted-foreground" />
                 </div>
                 
-                {/* File input styled nicely */}
+                {}
                 <label className="px-4 py-3 border border-border bg-card text-foreground hover:bg-secondary rounded-xl text-xs font-bold shadow-sm transition-colors cursor-pointer flex items-center shrink-0">
                   <span>{uploading ? 'Uploading...' : 'Upload'}</span>
                   <input
@@ -168,7 +168,7 @@ export default function Register() {
               <p className="text-[10px] text-muted-foreground">Upload a file via imgbb, or paste an external image link.</p>
             </div>
 
-            {/* Password */}
+            {}
             <div>
               <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Password</label>
               <div className="relative">

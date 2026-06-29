@@ -23,7 +23,7 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 bg-card/90 backdrop-blur-md border-b border-border transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Logo */}
+          {}
           <div className="flex items-center">
             <Link href="/" className="flex items-center gap-2 text-xl font-bold text-primary transition-transform duration-200 hover:scale-105">
               <FaUtensils className="h-6 w-6 animate-pulse" />
@@ -31,7 +31,7 @@ export default function Navbar() {
             </Link>
           </div>
 
-          {/* Desktop Nav Links */}
+          {}
           <div className="hidden md:flex items-center gap-6">
             {links.map((link) => (
               <Link
@@ -60,9 +60,9 @@ export default function Navbar() {
             )}
           </div>
 
-          {/* Right Action buttons */}
+          {}
           <div className="hidden md:flex items-center gap-4">
-            {/* Theme Toggle */}
+            {}
             <button
               onClick={toggleTheme}
               className="p-2 rounded-full border border-border bg-secondary text-foreground hover:bg-primary hover:text-primary-foreground transition-all duration-200"
@@ -80,7 +80,7 @@ export default function Navbar() {
                         src={user.image}
                         alt={user.name}
                         className="h-8 w-8 rounded-full object-cover border border-primary"
-                        onError={(e) => { e.target.src = ''; }} // fallback on error
+                        onError={(e) => { e.target.src = ''; }} 
                       />
                     ) : (
                       <FaUserCircle className="h-8 w-8 text-muted-foreground" />
@@ -118,9 +118,9 @@ export default function Navbar() {
             )}
           </div>
 
-          {/* Mobile hamburger menu button */}
+          {}
           <div className="flex md:hidden items-center gap-3">
-            {/* Theme Toggle (Mobile) */}
+            {}
             <button
               onClick={toggleTheme}
               className="p-2 rounded-full border border-border bg-secondary text-foreground transition-all duration-200"
@@ -138,7 +138,7 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {}
       {isOpen && (
         <div className="md:hidden border-t border-border bg-card transition-all duration-300">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">

@@ -44,7 +44,7 @@ export default function AdminOverview() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {/* Total Users */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition-shadow">
           <div className="h-12 w-12 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-500 flex items-center justify-center text-xl">
             <FaUsers />
@@ -55,7 +55,7 @@ export default function AdminOverview() {
           </div>
         </div>
 
-        {/* Total Recipes */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition-shadow">
           <div className="h-12 w-12 rounded-xl bg-orange-500/10 border border-orange-500/20 text-orange-500 flex items-center justify-center text-xl">
             <FaBook />
@@ -66,7 +66,7 @@ export default function AdminOverview() {
           </div>
         </div>
 
-        {/* Total Premium Members */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition-shadow">
           <div className="h-12 w-12 rounded-xl bg-yellow-500/10 border border-yellow-500/20 text-yellow-600 dark:text-yellow-400 flex items-center justify-center text-xl">
             <FaCrown />
@@ -77,7 +77,7 @@ export default function AdminOverview() {
           </div>
         </div>
 
-        {/* Total Pending Reports */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4 shadow-sm hover:shadow-md transition-shadow">
           <div className="h-12 w-12 rounded-xl bg-red-500/10 border border-red-500/20 text-red-500 flex items-center justify-center text-xl">
             <FaExclamationTriangle />

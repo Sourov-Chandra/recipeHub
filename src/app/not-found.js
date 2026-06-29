@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <div className="flex-1 flex flex-col items-center justify-center py-20 px-4 text-center bg-gradient-to-br from-background via-secondary/20 to-background">
       <div className="max-w-md w-full bg-card border border-border p-8 sm:p-10 rounded-2xl shadow-xl flex flex-col items-center">
-        {/* Chef Icon / Illustration */}
+        {}
         <div className="relative mb-6">
           <div className="h-24 w-24 bg-primary/10 border border-primary/20 text-primary flex items-center justify-center rounded-3xl text-4xl shadow-sm animate-pulse">
             <FaUtensils />

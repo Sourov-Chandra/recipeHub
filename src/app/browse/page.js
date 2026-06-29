@@ -11,7 +11,7 @@ export default function BrowseRecipes() {
   const router = useRouter();
   const searchParams = useSearchParams();
 
-  // Read initial params
+  
   const initialCategory = searchParams.get('category') ? searchParams.get('category').split(',') : [];
   const initialSearch = searchParams.get('search') || '';
   const initialPage = parseInt(searchParams.get('page')) || 1;
@@ -24,7 +24,7 @@ export default function BrowseRecipes() {
   const [totalPages, setTotalPages] = useState(1);
   const [loading, setLoading] = useState(true);
 
-  // Sync params with URL state
+  
   const updateURL = (newSearch, newCategories, newPage) => {
     const params = new URLSearchParams();
     if (newSearch) params.set('search', newSearch);
@@ -56,9 +56,9 @@ export default function BrowseRecipes() {
     };
 
     loadRecipes();
-  }, [page, selectedCategories, searchParams]); // watch searchParams to reload when query changes
+  }, [page, selectedCategories, searchParams]); 
 
-  // Triggered on search input submit
+  
   const handleSearchSubmit = (e) => {
     e.preventDefault();
     setPage(1);
@@ -98,7 +98,7 @@ export default function BrowseRecipes() {
         <p className="text-muted-foreground text-sm mt-1">Discover secret recipes, chef-specials, and community creations.</p>
       </div>
 
-      {/* Filter and Search Bar */}
+      {}
       <div className="bg-card rounded-2xl border border-border p-6 mb-8 shadow-sm flex flex-col gap-6">
         <form onSubmit={handleSearchSubmit} className="flex gap-2">
           <div className="relative flex-1">
@@ -119,7 +119,7 @@ export default function BrowseRecipes() {
           </button>
         </form>
 
-        {/* Categories Selector */}
+        {}
         <div>
           <div className="flex items-center gap-2 mb-3 text-xs font-bold text-muted-foreground uppercase tracking-wider">
             <FaFilter className="h-3 w-3 text-primary" /> Filter by Category
@@ -154,7 +154,7 @@ export default function BrowseRecipes() {
         </div>
       </div>
 
-      {/* Loading state / Grid Results */}
+      {}
       {loading ? (
         <div className="flex flex-col items-center justify-center py-20 flex-1">
           <div className="animate-spin rounded-full h-10 w-10 border-2 border-primary border-t-transparent mb-4" />
@@ -176,14 +176,14 @@ export default function BrowseRecipes() {
         </div>
       ) : (
         <div className="flex-1 flex flex-col justify-between">
-          {/* Card Grid */}
+          {}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
             {recipes.map((recipe) => (
               <RecipeCard key={recipe._id} recipe={recipe} />
             ))}
           </div>
 
-          {/* Pagination Controls */}
+          {}
           {totalPages > 1 && (
             <div className="flex items-center justify-between border-t border-border pt-6 mt-auto">
               <button

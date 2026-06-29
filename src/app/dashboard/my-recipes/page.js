@@ -11,7 +11,7 @@ export default function MyRecipes() {
   const [recipes, setRecipes] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Edit form state
+  
   const [editingRecipe, setEditingRecipe] = useState(null);
   const [editForm, setEditForm] = useState({
     recipeName: '',
@@ -83,7 +83,7 @@ export default function MyRecipes() {
       });
       
       setEditingRecipe(null);
-      loadMyRecipes(); // reload to get updated info
+      loadMyRecipes(); 
     } catch (err) {
       console.error("Error editing recipe:", err);
       setEditError(err.message || "Failed to update recipe.");
@@ -209,7 +209,7 @@ export default function MyRecipes() {
         </div>
       )}
 
-      {/* Edit Recipe Modal */}
+      {}
       {editingRecipe && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4 overflow-y-auto">
           <div className="bg-card w-full max-w-2xl rounded-2xl border border-border shadow-2xl p-6 relative my-8">
@@ -231,7 +231,7 @@ export default function MyRecipes() {
 
             <form onSubmit={handleEditSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {/* Name */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Recipe Name</label>
                   <input
@@ -243,7 +243,7 @@ export default function MyRecipes() {
                   />
                 </div>
 
-                {/* Category */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Category</label>
                   <select
@@ -261,7 +261,7 @@ export default function MyRecipes() {
                   </select>
                 </div>
 
-                {/* Cuisine */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Cuisine Type</label>
                   <input
@@ -273,7 +273,7 @@ export default function MyRecipes() {
                   />
                 </div>
 
-                {/* Difficulty */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Difficulty</label>
                   <select
@@ -287,7 +287,7 @@ export default function MyRecipes() {
                   </select>
                 </div>
 
-                {/* Prep Time */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Preparation Time (minutes)</label>
                   <input
@@ -300,7 +300,7 @@ export default function MyRecipes() {
                   />
                 </div>
 
-                {/* Price (if premium user) */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2 flex items-center gap-1">
                     <FaCoins className="text-primary" /> Recipe Price (USD, Set 0 for free)
@@ -319,7 +319,7 @@ export default function MyRecipes() {
                   )}
                 </div>
 
-                {/* Ingredients */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Ingredients (one per line)</label>
                   <textarea
@@ -331,7 +331,7 @@ export default function MyRecipes() {
                   />
                 </div>
 
-                {/* Instructions */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Instructions</label>
                   <textarea

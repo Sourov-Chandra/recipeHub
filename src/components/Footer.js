@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           
-          {/* Logo & Intro */}
+          {}
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2 text-xl font-bold text-primary">
               <FaUtensils className="h-5 w-5" />
@@ -18,7 +18,7 @@ export default function Footer() {
             <p className="text-sm text-muted-foreground">
               Discover, cook, and share amazing recipes with food lovers worldwide. Join our community of food enthusiasts today.
             </p>
-            {/* Social Links */}
+            {}
             <div className="flex gap-4 mt-2">
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-200" aria-label="Facebook">
                 <FaFacebook className="h-5 w-5" />
@@ -35,7 +35,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Quick Links */}
+          {}
           <div>
             <h3 className="text-sm font-semibold text-foreground uppercase tracking-wider mb-4">Quick Links</h3>
             <ul className="space-y-2">
@@ -62,7 +62,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Recipes Categories */}
+          {}
           <div>
             <h3 className="text-sm font-semibold text-foreground uppercase tracking-wider mb-4">Categories</h3>
             <ul className="space-y-2">
@@ -89,7 +89,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Information */}
+          {}
           <div className="flex flex-col gap-4">
             <h3 className="text-sm font-semibold text-foreground uppercase tracking-wider">Contact Info</h3>
             <ul className="space-y-2">

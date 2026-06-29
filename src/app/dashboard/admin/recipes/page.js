@@ -8,7 +8,7 @@ export default function ManageRecipes() {
   const [recipes, setRecipes] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Edit form state (similar to user dashboard edit modal)
+  
   const [editingRecipe, setEditingRecipe] = useState(null);
   const [editForm, setEditForm] = useState({
     recipeName: '',
@@ -26,7 +26,7 @@ export default function ManageRecipes() {
   const loadAllRecipes = async () => {
     setLoading(true);
     try {
-      const data = await fetchAPI('/recipes?limit=100'); // gets active/reported recipes
+      const data = await fetchAPI('/recipes?limit=100'); 
       setRecipes(data.recipes || []);
     } catch (err) {
       console.error("Error fetching all recipes:", err);
@@ -198,7 +198,7 @@ export default function ManageRecipes() {
         </table>
       </div>
 
-      {/* Edit Recipe Modal */}
+      {}
       {editingRecipe && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4 overflow-y-auto">
           <div className="bg-card w-full max-w-2xl rounded-2xl border border-border shadow-2xl p-6 relative my-8">
@@ -220,7 +220,7 @@ export default function ManageRecipes() {
 
             <form onSubmit={handleEditSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {/* Name */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Recipe Name</label>
                   <input
@@ -232,7 +232,7 @@ export default function ManageRecipes() {
                   />
                 </div>
 
-                {/* Category */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Category</label>
                   <select
@@ -250,7 +250,7 @@ export default function ManageRecipes() {
                   </select>
                 </div>
 
-                {/* Cuisine */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Cuisine Type</label>
                   <input
@@ -262,7 +262,7 @@ export default function ManageRecipes() {
                   />
                 </div>
 
-                {/* Difficulty */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Difficulty</label>
                   <select
@@ -276,7 +276,7 @@ export default function ManageRecipes() {
                   </select>
                 </div>
 
-                {/* Prep Time */}
+                {}
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Preparation Time (minutes)</label>
                   <input
@@ -289,7 +289,7 @@ export default function ManageRecipes() {
                   />
                 </div>
 
-                {/* Price */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Recipe Price (USD, Set 0 for free)</label>
                   <input
@@ -302,7 +302,7 @@ export default function ManageRecipes() {
                   />
                 </div>
 
-                {/* Ingredients */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Ingredients (one per line)</label>
                   <textarea
@@ -314,7 +314,7 @@ export default function ManageRecipes() {
                   />
                 </div>
 
-                {/* Instructions */}
+                {}
                 <div className="sm:col-span-2">
                   <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Instructions</label>
                   <textarea

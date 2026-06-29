@@ -11,7 +11,7 @@ export async function fetchAPI(endpoint, options = {}) {
   const config = {
     ...options,
     headers,
-    credentials: 'include', // Send cookies (JWT and Better Auth)
+    credentials: 'include', 
   };
 
   if (config.body && typeof config.body === 'object') {

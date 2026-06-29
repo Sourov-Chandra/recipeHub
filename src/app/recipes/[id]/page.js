@@ -14,19 +14,19 @@ export default function RecipeDetails() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   
-  // Likes and Favorites state
+  
   const [likes, setLikes] = useState(0);
   const [hasLiked, setHasLiked] = useState(false);
   const [isFavorite, setIsFavorite] = useState(false);
   const [favLoading, setFavLoading] = useState(false);
 
-  // Report Modal state
+  
   const [showReportModal, setShowReportModal] = useState(false);
   const [reportReason, setReportReason] = useState('Spam');
   const [reportLoading, setReportLoading] = useState(false);
   const [reportSuccess, setReportSuccess] = useState(false);
 
-  // Checkout Loading state
+  
   const [checkoutLoading, setCheckoutLoading] = useState(false);
 
   useEffect(() => {
@@ -40,7 +40,7 @@ export default function RecipeDetails() {
         setRecipe(data.recipe);
         setLikes(data.recipe.likesCount || 0);
 
-        // Check if this recipe is in user's favorites
+        
         if (user) {
           const favData = await fetchAPI('/favorites');
           const isFav = favData.favorites?.some(f => f._id === id);
@@ -62,7 +62,7 @@ export default function RecipeDetails() {
       router.push(`/login?redirect=/recipes/${id}`);
       return;
     }
-    if (hasLiked) return; // Prevent multiple likes in session
+    if (hasLiked) return; 
 
     try {
       const data = await fetchAPI(`/recipes/${id}/like`, { method: 'POST' });
@@ -142,7 +142,7 @@ export default function RecipeDetails() {
       });
 
       if (data.url) {
-        window.location.href = data.url; // Redirect to Stripe Checkout
+        window.location.href = data.url; 
       }
     } catch (err) {
       console.error("Checkout error:", err);
@@ -178,7 +178,7 @@ export default function RecipeDetails() {
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
-      {/* Back Button */}
+      {}
       <button
         onClick={() => router.push('/browse')}
         className="mb-6 flex items-center gap-1 text-sm font-semibold text-muted-foreground hover:text-primary transition-colors"
@@ -186,9 +186,9 @@ export default function RecipeDetails() {
         &larr; Back to Browse
       </button>
 
-      {/* Hero Banner Grid */}
+      {}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
-        {/* Left: Image */}
+        {}
         <div className="lg:col-span-7 relative aspect-video w-full rounded-2xl overflow-hidden border border-border shadow-md bg-muted">
           <img
             src={recipe.recipeImage || 'https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=800&auto=format&fit=crop&q=60'}
@@ -197,7 +197,7 @@ export default function RecipeDetails() {
           />
         </div>
 
-        {/* Right: Summary info */}
+        {}
         <div className="lg:col-span-5 flex flex-col justify-between">
           <div>
             <span className="px-3 py-1 bg-primary/10 text-primary text-xs font-bold rounded-full uppercase tracking-wider mb-4 inline-block">
@@ -230,9 +230,9 @@ export default function RecipeDetails() {
             </div>
           </div>
 
-          {/* Interaction Bar */}
+          {}
           <div className="border-t border-border pt-6 flex flex-wrap gap-3 items-center">
-            {/* Like */}
+            {}
             <button
               onClick={handleLike}
               className={`flex items-center gap-2 px-5 py-2.5 rounded-xl border text-sm font-bold transition-all ${
@@ -245,7 +245,7 @@ export default function RecipeDetails() {
               <span>{likes} {likes === 1 ? 'Like' : 'Likes'}</span>
             </button>
 
-            {/* Favorite */}
+            {}
             <button
               onClick={handleFavoriteToggle}
               disabled={favLoading}
@@ -259,7 +259,7 @@ export default function RecipeDetails() {
               <span>{isFavorite ? 'Favorited' : 'Add Favorite'}</span>
             </button>
 
-            {/* Report */}
+            {}
             <button
               onClick={() => setShowReportModal(true)}
               className="flex items-center gap-2 px-5 py-2.5 bg-card border border-border hover:bg-red-500/10 hover:text-red-500 hover:border-red-500/20 rounded-xl text-sm font-bold text-muted-foreground transition-all ml-auto"
@@ -271,12 +271,12 @@ export default function RecipeDetails() {
         </div>
       </div>
 
-      {/* Main Details Grid - Locked state check */}
+      {}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        {/* Locked Recipe Section */}
+        {}
         {recipe.isLocked ? (
           <div className="lg:col-span-12 border border-border bg-card rounded-2xl p-8 flex flex-col items-center justify-center text-center shadow-md relative overflow-hidden">
-            {/* Blurred Backdrop Content for Aesthetics */}
+            {}
             <div className="absolute inset-0 filter blur-md opacity-10 select-none pointer-events-none p-10 flex flex-col gap-6">
               <div className="h-6 bg-foreground rounded w-1/4"></div>
               <div className="h-4 bg-foreground rounded w-3/4"></div>
@@ -313,9 +313,9 @@ export default function RecipeDetails() {
             </div>
           </div>
         ) : (
-          /* Unlocked Content */
+          
           <>
-            {/* Ingredients */}
+            {}
             <div className="lg:col-span-4 bg-card rounded-2xl border border-border p-6 shadow-sm">
               <h3 className="text-lg font-bold text-foreground border-b border-border pb-3 mb-4">Ingredients</h3>
               <ul className="space-y-3">
@@ -328,7 +328,7 @@ export default function RecipeDetails() {
               </ul>
             </div>
 
-            {/* Instructions */}
+            {}
             <div className="lg:col-span-8 bg-card rounded-2xl border border-border p-6 shadow-sm">
               <h3 className="text-lg font-bold text-foreground border-b border-border pb-3 mb-4">Cooking Instructions</h3>
               <p className="text-sm text-foreground whitespace-pre-line leading-relaxed">
@@ -339,7 +339,7 @@ export default function RecipeDetails() {
         )}
       </div>
 
-      {/* Report Modal */}
+      {}
       {showReportModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4">
           <div className="bg-card w-full max-w-md rounded-2xl border border-border shadow-2xl p-6 relative">

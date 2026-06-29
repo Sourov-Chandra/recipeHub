@@ -72,7 +72,7 @@ export default function ManageUsers() {
                       src={member.image}
                       alt={member.name}
                       className="h-9 w-9 rounded-full object-cover border border-border"
-                      onError={(e) => { e.target.src = ''; }} // fallback on error
+                      onError={(e) => { e.target.src = ''; }} 
                     />
                   ) : (
                     <FaUserCircle className="h-9 w-9 text-muted-foreground" />
@@ -112,7 +112,7 @@ export default function ManageUsers() {
                 <td className="px-6 py-4 text-center">
                   <button
                     onClick={() => handleToggleBlock(member)}
-                    disabled={member.role === 'admin'} // cannot block fellow admins
+                    disabled={member.role === 'admin'} 
                     className={`inline-flex items-center gap-1.5 px-3 py-1.5 border text-xs font-semibold rounded-xl transition-colors disabled:opacity-50 disabled:pointer-events-none ${
                       member.isBlocked
                         ? 'border-emerald-500/20 text-emerald-500 bg-emerald-500/5 hover:bg-emerald-500/10'

@@ -21,12 +21,12 @@ export default function UserDashboard() {
     const loadStats = async () => {
       setLoading(true);
       try {
-        // Fetch user's own recipes
+        
         const recipesData = await fetchAPI(`/recipes?authorEmail=${user.email}&limit=100`);
         const ownRecipes = recipesData.recipes || [];
         const likes = ownRecipes.reduce((sum, r) => sum + (r.likesCount || 0), 0);
 
-        // Fetch favorites
+        
         const favData = await fetchAPI('/favorites');
         const favCount = favData.favorites?.length || 0;
 
@@ -53,7 +53,7 @@ export default function UserDashboard() {
         body: { type: 'premium' }
       });
       if (data.url) {
-        window.location.href = data.url; // Redirect to Stripe checkout
+        window.location.href = data.url; 
       }
     } catch (err) {
       console.error("Stripe checkout redirection error:", err);
@@ -73,7 +73,7 @@ export default function UserDashboard() {
 
   return (
     <div className="flex-1 flex flex-col gap-8">
-      {/* Welcome & Premium Banner */}
+      {}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 bg-secondary/30 border border-border p-6 rounded-2xl">
         <div>
           <h2 className="text-2xl font-black text-foreground">Welcome Back, {user.name}!</h2>
@@ -96,9 +96,9 @@ export default function UserDashboard() {
         )}
       </div>
 
-      {/* Statistics Cards */}
+      {}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-        {/* Total Recipes */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4">
           <div className="h-12 w-12 rounded-xl bg-orange-500/10 border border-orange-500/20 text-orange-500 flex items-center justify-center text-xl">
             <FaBook />
@@ -109,7 +109,7 @@ export default function UserDashboard() {
           </div>
         </div>
 
-        {/* Total Favorites */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4">
           <div className="h-12 w-12 rounded-xl bg-yellow-500/10 border border-yellow-500/20 text-yellow-500 flex items-center justify-center text-xl">
             <FaStar />
@@ -120,7 +120,7 @@ export default function UserDashboard() {
           </div>
         </div>
 
-        {/* Total Likes */}
+        {}
         <div className="bg-card border border-border p-6 rounded-2xl flex items-center gap-4">
           <div className="h-12 w-12 rounded-xl bg-rose-500/10 border border-rose-500/20 text-rose-500 flex items-center justify-center text-xl">
             <FaHeart />
@@ -132,7 +132,7 @@ export default function UserDashboard() {
         </div>
       </div>
 
-      {/* Premium Pitch block */}
+      {}
       {!user.isPremium && (
         <div className="border border-border bg-gradient-to-r from-yellow-500/10 via-amber-500/5 to-transparent rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2">
@@ -153,7 +153,7 @@ export default function UserDashboard() {
         </div>
       )}
 
-      {/* If Premium, show feature checklist */}
+      {}
       {user.isPremium && (
         <div className="border border-border bg-card rounded-2xl p-6">
           <h3 className="text-base font-bold text-foreground mb-4">Premium Membership Benefits Unlocked</h3>

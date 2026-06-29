@@ -25,7 +25,7 @@ export default function DashboardLayout({ children }) {
     );
   }
 
-  if (!user) return null; // Avoid rendering content during redirect
+  if (!user) return null; 
 
   const isAdmin = user.role === 'admin';
 
@@ -51,7 +51,7 @@ export default function DashboardLayout({ children }) {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8 flex-1 flex flex-col lg:flex-row gap-8 w-full">
-      {/* Sidebar */}
+      {}
       <aside className="w-full lg:w-64 bg-card border border-border rounded-2xl p-5 shadow-sm h-fit shrink-0">
         <div className="flex items-center gap-3 mb-6 border-b border-border pb-4">
           <div className="h-10 w-10 rounded-full bg-primary/10 border border-primary/20 text-primary flex items-center justify-center font-black">
@@ -87,7 +87,7 @@ export default function DashboardLayout({ children }) {
         </nav>
       </aside>
 
-      {/* Main Panel Content */}
+      {}
       <main className="flex-1 bg-card border border-border rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col min-w-0">
         {children}
       </main>

@@ -6,7 +6,7 @@ import { fetchAPI } from '@/lib/api';
 import RecipeCard from '@/components/RecipeCard';
 import { FaUtensils, FaUsers, FaCrown, FaStar, FaChevronRight, FaFire, FaBook } from 'react-icons/fa';
 
-// Mock recipes to render if the backend database is empty
+
 const mockFeaturedRecipes = [
   {
     _id: 'featured-1',
@@ -92,7 +92,7 @@ export default function Home() {
   useEffect(() => {
     const loadHomeData = async () => {
       try {
-        // Fetch featured
+        
         const featuredData = await fetchAPI('/recipes?isFeatured=true&limit=3');
         if (featuredData && featuredData.recipes && featuredData.recipes.length > 0) {
           setFeatured(featuredData.recipes);
@@ -100,7 +100,7 @@ export default function Home() {
           setFeatured(mockFeaturedRecipes);
         }
 
-        // Fetch popular (We query first 3 items sorted by likes on frontend or just get general recipes)
+        
         const recipesData = await fetchAPI('/recipes?limit=10');
         if (recipesData && recipesData.recipes && recipesData.recipes.length > 0) {
           const sorted = [...recipesData.recipes].sort((a, b) => (b.likesCount || 0) - (a.likesCount || 0));
@@ -145,7 +145,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col flex-1 w-full overflow-hidden">
-      {/* Banner Section */}
+      {}
       <section className="relative bg-gradient-to-r from-orange-500/10 via-amber-500/5 to-transparent py-20 lg:py-32 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 flex flex-col items-start text-left">
@@ -223,7 +223,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Section */}
+      {}
       <section className="py-20 bg-background border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
@@ -254,7 +254,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Extra Section 1: Culinary Categories */}
+      {}
       <section className="py-20 bg-secondary/20 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="text-xs font-bold uppercase tracking-wider text-primary mb-2 block">Quick Filter</span>
@@ -283,7 +283,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Popular Recipes Section */}
+      {}
       <section className="py-20 bg-background border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
@@ -314,7 +314,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Extra Section 2: Platform Stats */}
+      {}
       <section className="py-20 bg-gradient-to-b from-card to-secondary/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">

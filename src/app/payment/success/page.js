@@ -32,14 +32,14 @@ export default function PaymentSuccess() {
         });
         setPayment(data.payment);
         
-        // Trigger confetti explosion!
+        
         confetti({
           particleCount: 150,
           spread: 80,
           origin: { y: 0.6 }
         });
 
-        // Refresh user auth context session so premium status reflects in UI immediately
+        
         await checkUserSession();
       } catch (err) {
         console.error("Confirm payment failure:", err);
@@ -86,7 +86,7 @@ export default function PaymentSuccess() {
             Thank you! Your transaction has been completed, and your access has been unlocked.
           </p>
 
-          {/* Receipt Card */}
+          {}
           {payment && (
             <div className="w-full bg-secondary/40 border border-border p-5 rounded-xl text-left space-y-3 mb-8">
               <div className="flex items-center gap-1.5 text-xs font-bold text-muted-foreground uppercase tracking-wider border-b border-border pb-2">

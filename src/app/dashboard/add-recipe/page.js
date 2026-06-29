@@ -18,13 +18,13 @@ export default function AddRecipe() {
   const [instructions, setInstructions] = useState('');
   const [price, setPrice] = useState(0);
   
-  // Image states
+  
   const [recipeImage, setRecipeImage] = useState('');
   const [uploading, setUploading] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  // Count check for non-premium user warning
+  
   const [recipeCount, setRecipeCount] = useState(0);
 
   useEffect(() => {
@@ -80,7 +80,7 @@ export default function AddRecipe() {
       return;
     }
 
-    // Client-side limit check for non-premium
+    
     if (!user.isPremium && user.role !== 'admin' && recipeCount >= 2) {
       setError("Limit reached! Standard members are limited to exactly 2 recipe publications. Upgrade to Premium to unlock unlimited uploads.");
       return;
@@ -142,7 +142,7 @@ export default function AddRecipe() {
 
       <form onSubmit={handleSubmit} className="space-y-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          {/* Name */}
+          {}
           <div className="sm:col-span-2">
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Recipe Name *</label>
             <div className="relative">
@@ -159,7 +159,7 @@ export default function AddRecipe() {
             </div>
           </div>
 
-          {/* Category */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Category *</label>
             <select
@@ -178,7 +178,7 @@ export default function AddRecipe() {
             </select>
           </div>
 
-          {/* Cuisine */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Cuisine Type *</label>
             <input
@@ -192,7 +192,7 @@ export default function AddRecipe() {
             />
           </div>
 
-          {/* Difficulty */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Difficulty Level *</label>
             <select
@@ -207,7 +207,7 @@ export default function AddRecipe() {
             </select>
           </div>
 
-          {/* Prep Time */}
+          {}
           <div>
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Preparation Time (minutes) *</label>
             <input
@@ -222,7 +222,7 @@ export default function AddRecipe() {
             />
           </div>
 
-          {/* Recipe Image Upload (imgbb) */}
+          {}
           <div className="sm:col-span-2">
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Recipe Image</label>
             <div className="flex gap-3">
@@ -252,7 +252,7 @@ export default function AddRecipe() {
             <p className="text-[10px] text-muted-foreground mt-1">Upload a photo of your recipe directly (via imgbb) or paste an external URL.</p>
           </div>
 
-          {/* Price (Only active if user isPremium) */}
+          {}
           <div className="sm:col-span-2">
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2 flex items-center gap-1">
               <FaCoins className="text-primary" /> Recipe Price (USD, Set 0 for free)
@@ -276,7 +276,7 @@ export default function AddRecipe() {
             )}
           </div>
 
-          {/* Ingredients */}
+          {}
           <div className="sm:col-span-2">
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Ingredients (one per line) *</label>
             <textarea
@@ -290,7 +290,7 @@ export default function AddRecipe() {
             />
           </div>
 
-          {/* Instructions */}
+          {}
           <div className="sm:col-span-2">
             <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Instructions *</label>
             <textarea

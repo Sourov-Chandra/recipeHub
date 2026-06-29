@@ -14,7 +14,7 @@ export default function RecipeCard({ recipe }) {
 
   return (
     <div className="group flex flex-col h-full bg-card rounded-2xl border border-border overflow-hidden hover:shadow-xl hover:border-primary/20 transition-all duration-300 transform hover:-translate-y-1">
-      {/* Recipe Image & Badges */}
+      {}
       <div className="relative aspect-video w-full overflow-hidden bg-muted">
         {recipe.recipeImage ? (
           <img
@@ -32,12 +32,12 @@ export default function RecipeCard({ recipe }) {
           </div>
         )}
 
-        {/* Category Badge */}
+        {}
         <span className="absolute top-3 left-3 bg-black/60 text-white backdrop-blur-sm text-xs font-semibold px-2.5 py-1 rounded-full">
           {recipe.category}
         </span>
 
-        {/* Price/Lock Badge */}
+        {}
         {isPaid && (
           <span className="absolute top-3 right-3 flex items-center gap-1 bg-primary text-primary-foreground text-xs font-bold px-2.5 py-1 rounded-full shadow-md">
             <FaCoins className="h-3 w-3" />
@@ -46,14 +46,14 @@ export default function RecipeCard({ recipe }) {
         )}
       </div>
 
-      {/* Content */}
+      {}
       <div className="flex flex-col flex-1 p-5">
-        {/* Name */}
+        {}
         <h3 className="text-lg font-bold text-foreground line-clamp-1 group-hover:text-primary transition-colors mb-2">
           {recipe.recipeName}
         </h3>
 
-        {/* Cuisine & Difficulty & Prep Time Row */}
+        {}
         <div className="flex flex-wrap gap-2 mb-4">
           <span className="text-xs border border-border bg-secondary px-2 py-0.5 rounded-md font-medium text-muted-foreground">
             {recipe.cuisineType}
@@ -67,7 +67,7 @@ export default function RecipeCard({ recipe }) {
           </span>
         </div>
 
-        {/* Author & Likes */}
+        {}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-border">
           <div className="flex items-center gap-2 text-xs text-muted-foreground">
             <FaUser className="h-3 w-3 text-primary" />
@@ -79,7 +79,7 @@ export default function RecipeCard({ recipe }) {
           </div>
         </div>
 
-        {/* Details Button */}
+        {}
         <Link
           href={`/recipes/${recipe._id}`}
           className="mt-4 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl text-primary-foreground bg-primary hover:bg-primary/95 group-hover:shadow-md transition-all duration-200"

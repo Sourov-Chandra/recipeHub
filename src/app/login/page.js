@@ -18,7 +18,7 @@ export default function Login() {
 
   const redirectPath = searchParams.get('redirect') || '/';
 
-  // If already logged in, redirect away
+  
   useEffect(() => {
     if (user) {
       router.push(redirectPath);
@@ -32,7 +32,7 @@ export default function Login() {
 
     try {
       await login(email, password);
-      // login action redirects to dashboard inside AuthContext, but let's push redirection just in case
+      
       router.push(redirectPath);
     } catch (err) {
       console.error("Login failure:", err);
@@ -45,7 +45,7 @@ export default function Login() {
   const handleGoogleLogin = async () => {
     setError('');
     try {
-      // Trigger Better Auth Google login callback redirect
+      
       await authClient.signIn.social({
         provider: 'google',
         callbackURL: `${window.location.origin}/dashboard`
@@ -81,7 +81,7 @@ export default function Login() {
 
         <form onSubmit={handleSubmit} className="space-y-6">
           <div className="space-y-4">
-            {/* Email */}
+            {}
             <div>
               <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Email Address</label>
               <div className="relative">
@@ -97,7 +97,7 @@ export default function Login() {
               </div>
             </div>
 
-            {/* Password */}
+            {}
             <div>
               <label className="block text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Password</label>
               <div className="relative">
