@@ -1,6 +1,5 @@
-"use client";
-import { Suspense } from "react";
 import BrowseRecipesContent from "@/components/BrowseRecipesContent";
+import { Suspense } from "react";
 
 export default function BrowseRecipes() {
   return (

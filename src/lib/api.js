@@ -1,4 +1,7 @@
 let BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+if (BASE_URL.startsWith('http://') && BASE_URL.includes('.vercel.app')) {
+  BASE_URL = BASE_URL.replace('http://', 'https://');
+}
 if (!BASE_URL.endsWith('/api') && !BASE_URL.endsWith('/api/')) {
   BASE_URL = `${BASE_URL.replace(/\/$/, '')}/api`;
 }
